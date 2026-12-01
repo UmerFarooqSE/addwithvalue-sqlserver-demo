@@ -14,7 +14,7 @@ Demo code for my DEV post: **[AddWithValue Looked Harmless. My Index Disagreed](
 
 ## What you need
 
-1. [.NET 10 SDK](https://dotnet.microsoft.com/download)
+1. [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
 2. SQL Server LocalDB. It's included with Visual Studio, or available with the SQL Server Express installer.
 3. A tool to run SQL scripts against LocalDB, such as SSMS, Visual Studio's SQL Server Object Explorer, or VS Code with the SQL Server (mssql) extension.
 
