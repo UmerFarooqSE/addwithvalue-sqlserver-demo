@@ -1,6 +1,6 @@
 # AddWithValue vs typed parameters: a SQL Server demo
 
-Demo code for my DEV post: **[AddWithValue Looked Harmless. My Index Disagreed](POST_URL)**
+Demo code for my DEV post **"AddWithValue Looked Harmless. My Index Disagreed"**.
 
 `AddWithValue` sends a C# `string` as `NVARCHAR`. When the column is `VARCHAR`, SQL Server converts the column on every row, so it can't seek the index and scans it instead. This demo measures the difference.
 
@@ -54,4 +54,4 @@ Your timings will differ by machine. The logical reads should match closely.
 
 This project is licensed under the [MIT License](LICENSE).
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
